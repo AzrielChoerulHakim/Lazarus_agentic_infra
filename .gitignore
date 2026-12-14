@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+private/
+crm/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.jsonl
+*.eml
+coverage/

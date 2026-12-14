@@ -1,0 +1,18 @@
+{
+  "scope": "Nonvisual marketing infrastructure bootstrap; direct main, no deployment or outreach",
+  "base": "37c20ea5e126e0360c03a3733fa653f3c0b99015",
+  "designOsObservedHead": "f6770271a1a1a0fe3f0209a8faada238331d3a3e",
+  "mode": "single-agent",
+  "decisions": [
+    "No dedicated runtime",
+    "Independent conceptual adaptations",
+    "Professional card design and website bundle",
+    "Unknown card price quote-only"
+  ],
+  "limitations": [
+    "Official Design OS client execution gate not run; this is marketing infrastructure, no client UI",
+    "CRM and Gmail live integration not configured",
+    "No real campaign"
+  ],
+  "rollback": "Revert implementation commit; retain initial README; no force push"
+}

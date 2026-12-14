@@ -1,0 +1,2 @@
+# Architecture
+Single host agent uses 12 specialist roles and 30 focused skills with 7 workflows. registry.json is the index. Validators are pure, offline policy checks, not authorization or a tool proxy. Host executes actual plugin actions. Public operational repository and private CRM separated. No runtime or persistent database deployed. Professional and business segments each support card and web offers. No UI work.

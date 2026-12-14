@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "campaign",
+  "type": "object",
+  "required": [
+    "campaign_id",
+    "segment",
+    "service",
+    "objective"
+  ],
+  "properties": {
+    "campaign_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "segment": {
+      "enum": [
+        "BUSINESS",
+        "PROFESSIONAL"
+      ]
+    },
+    "service": {
+      "enum": [
+        "BUSINESS_WEBSITE",
+        "PROFESSIONAL_WEBSITE",
+        "BUSINESS_CARD",
+        "CARD_WEBSITE_BUNDLE"
+      ]
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

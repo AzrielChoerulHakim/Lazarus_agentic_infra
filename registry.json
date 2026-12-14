@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "roles": [
+    {
+      "id": "marketing-director",
+      "path": "agents/marketing-director.md",
+      "skills": [
+        "product-marketing-context",
+        "positioning",
+        "growth-experimentation"
+      ]
+    },
+    {
+      "id": "prospect-researcher",
+      "path": "agents/prospect-researcher.md",
+      "skills": [
+        "market-research",
+        "customer-research",
+        "prospecting"
+      ]
+    },
+    {
+      "id": "digital-auditor",
+      "path": "agents/digital-auditor.md",
+      "skills": [
+        "digital-absence-detection",
+        "website-opportunity-audit",
+        "competitor-profiling"
+      ]
+    },
+    {
+      "id": "lead-qualifier",
+      "path": "agents/lead-qualifier.md",
+      "skills": [
+        "commercial-fit-analysis",
+        "evidence-verification"
+      ]
+    },
+    {
+      "id": "offer-architect",
+      "path": "agents/offer-architect.md",
+      "skills": [
+        "offer-design",
+        "marketing-psychology",
+        "portfolio-matching",
+        "pricing-strategy"
+      ]
+    },
+    {
+      "id": "outreach-specialist",
+      "path": "agents/outreach-specialist.md",
+      "skills": [
+        "cold-email",
+        "copywriting",
+        "copy-editing",
+        "email-personalization"
+      ]
+    },
+    {
+      "id": "email-operator",
+      "path": "agents/email-operator.md",
+      "skills": [
+        "privacy-outreach-compliance",
+        "follow-up-strategy",
+        "reply-classification"
+      ]
+    },
+    {
+      "id": "client-discovery",
+      "path": "agents/client-discovery.md",
+      "skills": [
+        "client-discovery",
+        "reply-classification"
+      ]
+    },
+    {
+      "id": "proposal-strategist",
+      "path": "agents/proposal-strategist.md",
+      "skills": [
+        "micro-proposal-generation",
+        "proposal-writing",
+        "pricing-strategy"
+      ]
+    },
+    {
+      "id": "deal-strategist",
+      "path": "agents/deal-strategist.md",
+      "skills": [
+        "objection-handling",
+        "client-discovery"
+      ]
+    },
+    {
+      "id": "growth-analyst",
+      "path": "agents/growth-analyst.md",
+      "skills": [
+        "pipeline-management",
+        "prospect-memory",
+        "growth-experimentation",
+        "marketing-analytics"
+      ]
+    },
+    {
+      "id": "quality-controller",
+      "path": "agents/quality-controller.md",
+      "skills": [
+        "anti-generic-outreach",
+        "evidence-verification",
+        "privacy-outreach-compliance"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "market-research",
+      "path": "skills/intelligence/market-research/SKILL.md"
+    },
+    {
+      "id": "customer-research",
+      "path": "skills/intelligence/customer-research/SKILL.md"
+    },
+    {
+      "id": "prospecting",
+      "path": "skills/intelligence/prospecting/SKILL.md"
+    },
+    {
+      "id": "digital-absence-detection",
+      "path": "skills/intelligence/digital-absence-detection/SKILL.md"
+    },
+    {
+      "id": "website-opportunity-audit",
+      "path": "skills/intelligence/website-opportunity-audit/SKILL.md"
+    },
+    {
+      "id": "competitor-profiling",
+      "path": "skills/intelligence/competitor-profiling/SKILL.md"
+    },
+    {
+      "id": "product-marketing-context",
+      "path": "skills/marketing/product-marketing-context/SKILL.md"
+    },
+    {
+      "id": "positioning",
+      "path": "skills/marketing/positioning/SKILL.md"
+    },
+    {
+      "id": "offer-design",
+      "path": "skills/marketing/offer-design/SKILL.md"
+    },
+    {
+      "id": "marketing-psychology",
+      "path": "skills/marketing/marketing-psychology/SKILL.md"
+    },
+    {
+      "id": "commercial-fit-analysis",
+      "path": "skills/marketing/commercial-fit-analysis/SKILL.md"
+    },
+    {
+      "id": "portfolio-matching",
+      "path": "skills/marketing/portfolio-matching/SKILL.md"
+    },
+    {
+      "id": "cold-email",
+      "path": "skills/communication/cold-email/SKILL.md"
+    },
+    {
+      "id": "copywriting",
+      "path": "skills/communication/copywriting/SKILL.md"
+    },
+    {
+      "id": "copy-editing",
+      "path": "skills/communication/copy-editing/SKILL.md"
+    },
+    {
+      "id": "email-personalization",
+      "path": "skills/communication/email-personalization/SKILL.md"
+    },
+    {
+      "id": "follow-up-strategy",
+      "path": "skills/communication/follow-up-strategy/SKILL.md"
+    },
+    {
+      "id": "reply-classification",
+      "path": "skills/communication/reply-classification/SKILL.md"
+    },
+    {
+      "id": "client-discovery",
+      "path": "skills/sales/client-discovery/SKILL.md"
+    },
+    {
+      "id": "objection-handling",
+      "path": "skills/sales/objection-handling/SKILL.md"
+    },
+    {
+      "id": "micro-proposal-generation",
+      "path": "skills/sales/micro-proposal-generation/SKILL.md"
+    },
+    {
+      "id": "proposal-writing",
+      "path": "skills/sales/proposal-writing/SKILL.md"
+    },
+    {
+      "id": "pricing-strategy",
+      "path": "skills/sales/pricing-strategy/SKILL.md"
+    },
+    {
+      "id": "pipeline-management",
+      "path": "skills/revenue/pipeline-management/SKILL.md"
+    },
+    {
+      "id": "prospect-memory",
+      "path": "skills/revenue/prospect-memory/SKILL.md"
+    },
+    {
+      "id": "growth-experimentation",
+      "path": "skills/revenue/growth-experimentation/SKILL.md"
+    },
+    {
+      "id": "marketing-analytics",
+      "path": "skills/revenue/marketing-analytics/SKILL.md"
+    },
+    {
+      "id": "anti-generic-outreach",
+      "path": "skills/governance/anti-generic-outreach/SKILL.md"
+    },
+    {
+      "id": "evidence-verification",
+      "path": "skills/governance/evidence-verification/SKILL.md"
+    },
+    {
+      "id": "privacy-outreach-compliance",
+      "path": "skills/governance/privacy-outreach-compliance/SKILL.md"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "lead-discovery",
+      "path": "workflows/lead-discovery.md",
+      "roles": [
+        "marketing-director",
+        "prospect-researcher",
+        "digital-auditor",
+        "lead-qualifier"
+      ]
+    },
+    {
+      "id": "lead-qualification",
+      "path": "workflows/lead-qualification.md",
+      "roles": [
+        "digital-auditor",
+        "lead-qualifier",
+        "quality-controller"
+      ]
+    },
+    {
+      "id": "outreach",
+      "path": "workflows/outreach.md",
+      "roles": [
+        "offer-architect",
+        "outreach-specialist",
+        "quality-controller",
+        "email-operator"
+      ]
+    },
+    {
+      "id": "follow-up",
+      "path": "workflows/follow-up.md",
+      "roles": [
+        "email-operator",
+        "outreach-specialist",
+        "quality-controller",
+        "email-operator"
+      ]
+    },
+    {
+      "id": "reply-handling",
+      "path": "workflows/reply-handling.md",
+      "roles": [
+        "email-operator",
+        "client-discovery",
+        "deal-strategist"
+      ]
+    },
+    {
+      "id": "proposal",
+      "path": "workflows/proposal.md",
+      "roles": [
+        "client-discovery",
+        "offer-architect",
+        "proposal-strategist",
+        "quality-controller"
+      ]
+    },
+    {
+      "id": "weekly-review",
+      "path": "workflows/weekly-review.md",
+      "roles": [
+        "growth-analyst",
+        "marketing-director"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "prospect",
+  "type": "object",
+  "required": [
+    "prospect_id",
+    "business_name",
+    "segment",
+    "website_status",
+    "evidence",
+    "recommended_service",
+    "pipeline_status",
+    "suppressed"
+  ],
+  "properties": {
+    "prospect_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "business_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "segment": {
+      "enum": [
+        "BUSINESS",
+        "PROFESSIONAL"
+      ]
+    },
+    "industry": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "website_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "website_status": {
+      "enum": [
+        "NOT_FOUND",
+        "SOCIAL_ONLY",
+        "ACTIVE",
+        "OUTDATED",
+        "BROKEN",
+        "UNDER_CONSTRUCTION",
+        "UNKNOWN"
+      ]
+    },
+    "business_email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contact_status": {
+      "enum": [
+        "UNKNOWN",
+        "PUBLIC_BUSINESS",
+        "VERIFIED",
+        "INELIGIBLE"
+      ]
+    },
+    "contact_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "evidence.schema.json"
+      }
+    },
+    "identified_problems": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "recommended_service": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "BUSINESS_WEBSITE",
+          "PROFESSIONAL_WEBSITE",
+          "BUSINESS_CARD",
+          "CARD_WEBSITE_BUNDLE"
+        ]
+      }
+    },
+    "matched_portfolio": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "qualification_score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "confidence_level": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    },
+    "pipeline_status": {
+      "enum": [
+        "DISCOVERED",
+        "RESEARCHED",
+        "QUALIFIED",
+        "DRAFTED",
+        "APPROVED",
+        "CONTACTED",
+        "REPLIED",
+        "NEGOTIATION",
+        "WON",
+        "CLOSED",
+        "REJECTED",
+        "BOUNCED",
+        "UNSUBSCRIBED",
+        "FOLLOW_UP_DUE",
+        "SEND_UNKNOWN",
+        "DORMANT"
+      ]
+    },
+    "suppressed": {
+      "type": "boolean"
+    },
+    "last_contacted_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_action_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gmail_thread_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

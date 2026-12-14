@@ -1,0 +1,2 @@
+# Verification
+Run npm ci; npm run validate; npm test; npm run test:regression; npm run audit:repository. CI uses synthetic data only and no network sending. Deterministic validator coverage does not establish semantic evidence accuracy, actual Gmail integration or legal permission. Live pilot blocked until private ledger, sender and authorization verified. Red/green results and CI status must be reported from actual run.

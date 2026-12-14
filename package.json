@@ -1,0 +1,15 @@
+{
+  "name": "lazarus-agentic-infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node validators/repository-validator.mjs",
+    "test": "node --test evaluations/*.test.mjs",
+    "test:regression": "node --test evaluations/regression.test.mjs",
+    "audit:repository": "node validators/repository-validator.mjs"
+  }
+}

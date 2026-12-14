@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "approval",
+  "type": "object",
+  "required": [
+    "message",
+    "approved_by",
+    "expires_at"
+  ],
+  "properties": {
+    "message": {
+      "$ref": "message.schema.json"
+    },
+    "approved_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "event",
+  "type": "object",
+  "required": [
+    "prospect_id",
+    "type",
+    "at"
+  ],
+  "properties": {
+    "prospect_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "DISCOVERED",
+        "RESEARCHED",
+        "QUALIFIED",
+        "DRAFTED",
+        "APPROVED",
+        "CONTACTED",
+        "REPLIED",
+        "NEGOTIATION",
+        "WON",
+        "CLOSED",
+        "REJECTED",
+        "BOUNCED",
+        "UNSUBSCRIBED",
+        "FOLLOW_UP_DUE",
+        "SEND_UNKNOWN",
+        "DORMANT"
+      ]
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "connector_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

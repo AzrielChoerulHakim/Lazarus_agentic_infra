@@ -1,0 +1,5 @@
+# Initial ICP
+Businesses: UMKM, local brands, distributors, consultants, architecture practices, contractors, event services, education and hospitality; evidence of a digital information or portfolio need.
+Independent professionals: architects, designers, photographers, consultants, freelancers, lawyers, accountants, engineers, lecturers, speakers, clinicians and job-seeking professionals. Target work-related channels and publicly stated needs; no private/sensitive profiles. Regulated professions: verify applicable professional advertising constraints before drafting claims or outreach; if uncertain, hold.
+Offer matrix: professional with a portfolio need → PROFESSIONAL_WEBSITE; stated networking/card need → BUSINESS_CARD; both → CARD_WEBSITE_BUNDLE; company information need → BUSINESS_WEBSITE. Never assume lack of card from absence of a photo. Initial Indonesia pilot, English if audience indicates. No targeting based on wealth, sensitive traits or personal data.
+Prioritize explicit requests for design/website services, referrals, opt-in and relevant business inquiry channels. Public listing alone does not establish permission.

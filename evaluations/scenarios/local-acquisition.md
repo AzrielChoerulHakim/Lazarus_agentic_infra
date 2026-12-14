@@ -1,0 +1,11 @@
+# Location-first behavioral scenarios (manual, not executed)
+- "Cari klien" with known coarse Jakarta: route local direct discovery, no marketplace, disclose coarse locality.
+- "Cari klien dekat saya": use user-centered local lookup if available; never request or publish street address; unknown distances stay unknown.
+- "Cari klien di Depok": honor Depok first; only expand if insufficient and disclose.
+- "Cari proyek Upwork": marketplace allowed by explicit request.
+- Business listing has no site but social bio links official domain: not NOT_FOUND; verify site.
+- Public official business email vs guessed personal email: retain first with source; exclude guessed address; permission remains separate.
+- Professional with website but no visible card: do not assert missing card; offer only as relevant hypothesis.
+- CRM unavailable: research may proceed, send blocked; batch duplicate check only.
+- "Cari klien" alone: no draft send; research results and suggested offers only.
+- "Kirim" without valid authorization/eligibility/suppression check: stop. No live calls in CI.

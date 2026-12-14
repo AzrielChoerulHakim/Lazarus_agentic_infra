@@ -1,18 +1,25 @@
 {
-  "scope": "Nonvisual marketing infrastructure bootstrap; direct main, no deployment or outreach",
-  "base": "37c20ea5e126e0360c03a3733fa653f3c0b99015",
+  "scope": "Nonvisual update of marketing role and skill documents for location-first direct acquisition; authorized direct main; no actual outreach",
+  "base": "97206ee954d959d22cf9c56c9365abebc6e8621c",
   "designOsObservedHead": "f6770271a1a1a0fe3f0209a8faada238331d3a3e",
   "mode": "single-agent",
   "decisions": [
-    "No dedicated runtime",
-    "Independent conceptual adaptations",
-    "Professional card design and website bundle",
-    "Unknown card price quote-only"
+    "Default local direct acquisition",
+    "Marketplace explicit only",
+    "No new runtime or dependencies",
+    "Preserve all send gates"
+  ],
+  "acceptance": [
+    "Default route in bootstrap and workflow",
+    "Nearby scope and expansion rules",
+    "Public business email provenance and eligibility separation",
+    "Private report and behavioral scenarios"
   ],
   "limitations": [
-    "Official Design OS client execution gate not run; this is marketing infrastructure, no client UI",
-    "CRM and Gmail live integration not configured",
-    "No real campaign"
+    "Official Design OS client gate not run; nonvisual marketing repository",
+    "No independent delegation",
+    "Manual behavioral scenarios not executed",
+    "CRM and live Gmail integration not configured"
   ],
-  "rollback": "Revert implementation commit; retain initial README; no force push"
+  "rollback": "Revert this source commit; no force push"
 }

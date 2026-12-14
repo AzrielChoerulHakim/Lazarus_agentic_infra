@@ -1,4 +1,3 @@
 # lead-qualification
-Roles in order: digital-auditor → lead-qualifier → quality-controller.
-Check contact appropriateness, verified evidence and suppression. Score using validators/core.mjs; unknowns contribute no assumed points. High score never overrides eligibility. Output score, reasons and route; unknowns require research.
-Use private ledger for real data. Return outcome, evidence, blockers and next action.
+Roles: digital-auditor → lead-qualifier → quality-controller.
+Consume records from location-first discovery. Check actual identity, geographic evidence, website status, public business contact/source, opportunity evidence, duplication and suppression where private state is available. Score using validators/core.mjs; unknowns contribute no assumed points. High score never overrides eligibility. Rank qualified research candidates by fit and evidence; local ordering only if supported. Mark contact-source verification separately from send eligibility and delivery status. If CRM unavailable, label SEND_BLOCKED, do not claim deduplication beyond this batch. Return service hypothesis, reasons, uncertainty, next action. Research-ready is not send-ready. Use private ledger for real data; do not commit candidate records.
